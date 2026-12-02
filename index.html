@@ -10,23 +10,21 @@
 <body>
     <div class="outer_container">
         <h2>Currency Converter</h2>
-        <p>Enter Amount</p>
-        <div class = "input-div">
-            <input type="text" placeholder="enter your amount">
+        <div class="amount">
+            <p>Enter Amount</p> 
+            <input value="1" type="text" />
         </div>
         <div class="inner_container">
             <div class="form_conatiner">
                 <p>From</p>
                 <div class ="box ">
                     <div class="dropdown_box">
-                        <img src="https://flagsapi.com/IN/flat/64.png" alt="">
-                        <select name="From" id="">
+                        <select id="from">
                             <option value="USD">USD</option>
                             <option value="INR" selected>INR</option>
                             <option value="AUS">AUS</option>
                         </select>
                     </div>
-                    
                 </div>
             </div>
             <div class ="icon">
@@ -36,20 +34,17 @@
                 <p>To</p>
                 <div class ="box ">
                     <div class="dropdown_box">
-                        <img src="https://flagsapi.com/US/flat/64.png" alt="">
-                        <select name="From" id="">
+                        <select id="to">
                             <option value="USD">USD</option>
                             <option value="INR">INR</option>
                             <option value="AUS">AUS</option>
                         </select>
                     </div>
                 </div>  
-
             </div>
-
         </div>
-        <div class="msg">1USD = 80INR</div>
         <button>Get Exchange Rate</button>
+        <div class = "msg"></div>
     </div>
 
 

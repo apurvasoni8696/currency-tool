@@ -8,6 +8,45 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background-color: blanchedalmond;
+    background-color: rgb(23, 82, 97);
+
+}
+
+body h2 {
+    text-align: center;
+}
+
+body p {
+    padding-top: 1rem;
+}
+
+.outer_container {
+    height: 400px;
+    width: 400px;
+    background-color:rgb(106, 185, 218);
+    padding: 1rem 1rem 1rem 1rem;
+    border-radius: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.inner_container {
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem 0px 2rem 0px;
+}
+
+.icon i {
+    text-align: center;
+    padding-top: 2rem;
+  
+}
+
+.msg{
+    height: 20px;
+    width: 200px;
+    background-color: white;
+    margin: 2rem 0px 0px 6rem;
+    border-radius: 5px;
 
 }
