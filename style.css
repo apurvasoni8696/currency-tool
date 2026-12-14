@@ -30,16 +30,28 @@ body p {
     justify-content: center;
 }
 
+
 .inner_container {
     display: flex;
     justify-content: space-between;
     padding: 2rem 0px 2rem 0px;
 }
 
+#from {
+    cursor: pointer;
+}
+
+#to {
+    cursor: pointer;
+}
+
 .icon i {
     text-align: center;
     padding-top: 2rem;
   
+}
+button{
+    cursor: pointer;
 }
 
 .msg{
@@ -48,5 +60,5 @@ body p {
     background-color: white;
     margin: 2rem 0px 0px 6rem;
     border-radius: 5px;
-
+    text-align: center;
 }
